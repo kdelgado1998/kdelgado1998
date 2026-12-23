@@ -4,7 +4,7 @@
 
 ## 🚀 [View my Portfolio →](https://portafoliokeylordelgado.netlify.app/)
 
-Systems Engineer focused on data analysis. I use **dbt**, **Python** and **Google Cloud (BigQuery, Cloud Storage)** to turn raw data into clean, tested models that answer business questions. I also bring a front-end development background and I'm Microsoft Azure certified (**AZ-104**).
+Systems Engineer focused on data analysis. I use **dbt**, **Python** and **Google Cloud (BigQuery, Cloud Storage)** to turn raw data into clean, tested models that answer business questions. I also bring a front-end development background.
 
 ## 🛠️ Tech Stack
 
